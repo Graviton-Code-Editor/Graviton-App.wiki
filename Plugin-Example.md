@@ -9,7 +9,6 @@ First, create your plugin's folder in the .graviton/plugins directory. It might 
 └───/plugins
 |   |
 |   └───/myPlugin
-|       |   package.json
 |   
 └───/plugins_db
 |   config.json
