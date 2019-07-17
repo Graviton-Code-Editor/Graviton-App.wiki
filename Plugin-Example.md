@@ -35,7 +35,6 @@ Inside package.json paste this:
    "description":"A super plugin!",
    "folder":"myPlugin",
    "main":"main.js",
-   "javascript":[],
    "css":[]
 }   
 
