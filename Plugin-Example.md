@@ -1,5 +1,8 @@
 This is a short explanation of how to make a simple plugin.
 
+**Prerequisites:**
+* Graviton v1.0.3+
+
 First, create your plugin's folder in the .graviton/plugins directory. It might look like:
 
 ```
