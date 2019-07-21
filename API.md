@@ -1,3 +1,20 @@
+### Plugin instance
+Our plugin instance will allow us to save,load,remove data locally in a easy way.
+
+Creating it:
+```javascript
+const my_plugin = new Plugin({
+  name:'myPlugin'
+})
+```
+We can also access directly to some basic info:
+
+```javascript
+my_plugin.version;
+my_plugin.version;
+my_plugin.version;
+```
+
 ### graviton [object]
 
 #### getCurrentTheme()
