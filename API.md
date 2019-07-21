@@ -10,8 +10,9 @@ const my_plugin = new Plugin({
 We can also access directly to some basic info:
 
 ```javascript
-my_plugin.version;
-my_plugin.version;
+my_plugin.name;
+my_plugin.description;
+my_plugin.author;
 my_plugin.version;
 ```
 
