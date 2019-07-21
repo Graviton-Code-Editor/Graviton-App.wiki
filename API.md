@@ -15,6 +15,45 @@ my_plugin.description;
 my_plugin.author;
 my_plugin.version;
 ```
+#### createData
+This should be on top of code since it create the initial data. If already exists some data this will not overwrite it.
+```javascript
+my_plugin.createData({
+'Something':true
+})
+```
+
+#### saveData
+This will always overwrite the existing data.
+```javascript
+my_plugin.saveData({
+'Something':false
+})
+```
+
+#### setData
+This will only change a property value
+```javascript
+my_plugin.setData('Something','wow')
+```
+
+#### getData
+This will return you the data.
+```javascript
+my_plugin.getData()// {'Something':'wow'}
+```
+
+#### deleteData
+This will delete the data.
+Deleting all data:
+```javascript
+my_plugin.deleteData()
+```
+
+Deleting only a property
+```javascript
+my_plugin.deleteData('Something')
+```
 
 ### graviton [object]
 
