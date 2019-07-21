@@ -6,7 +6,7 @@ Returns the name of the current applied theme.
 
 Example: 
 
-```
+```javascript
 graviton.getCurrentTheme();
 //Dark
 ```
@@ -17,7 +17,7 @@ Set's the theme by to the passed name
 
 Example: 
 
-```
+```javascript
 graviton.setThemeByName("Artic");
 ```
 
@@ -62,7 +62,7 @@ Returns an object with info about the host's operative system.
 | linux | Linux |
 
 Example:
-```
+```javascript
 graviton.currentOS()
 /* Returns:
 {
@@ -91,7 +91,7 @@ A short way to throw a notification error.
 Add buttons to the default context menu by passing an object.
 
 Example:
-```
+```javascript
 graviton.addContextMenu({
 	"Button1":"console.log('Hello Gravitoners!')"
 })
@@ -103,7 +103,7 @@ graviton.addContextMenu({
 Maximize or no by passing a value
 
 Example:
-```
+```javascript
 graviton.toggleFullScreen(false)
 
 ```
@@ -113,7 +113,7 @@ graviton.toggleFullScreen(false)
 Toggle the editor mode.
 
 Example:
-```
+```javascript
 graviton.toggleZenMode();
 
 //Mode = zen
@@ -128,7 +128,7 @@ graviton.toggleZenMode();
 Delete the recents projects history
 
 Example:
-```
+```javascript
 graviton.deleteLog()
 
 ```
@@ -138,7 +138,7 @@ graviton.deleteLog()
 Invert the current status:
 
 Example:
-```
+```javascript
 graviton.toggleAutoCompletation()
 //ON
 
@@ -151,7 +151,7 @@ graviton.toggleAutoCompletation()
 Invert the current status:
 
 Example:
-```
+```javascript
 graviton.toggleLineWrapping()
 //ON
 
@@ -164,7 +164,7 @@ graviton.toggleLineWrapping()
 Invert the current status:
 
 Example:
-```
+```javascript
 graviton.toggleHighlighting()
 //OFF
 
@@ -176,7 +176,7 @@ graviton.toggleHighlighting()
 Use the system's accent color if is available.
 
 Example:
-```
+```javascript
 graviton.useSystemAccent()
 //ON
 
@@ -189,7 +189,7 @@ graviton.useSystemAccent()
 Invert the current status:
 
 Example:
-```
+```javascript
 graviton.toggleAnimations()
 //OFF
 
@@ -203,7 +203,7 @@ graviton.toggleAnimations()
 
 Returns the HTML object:
 
-```
+```javascript
 document.addEventListener("file_saved",function(e){
 	console.log(e.detail.object)
 })
@@ -213,7 +213,7 @@ document.addEventListener("file_saved",function(e){
 
 Through the Codemirror API:
 
-```
+```javascript
 editor.on("change",function(){
 	console.log("Editor modified ID's:"+graviton.getCurrentEditor().id)
 })
@@ -223,7 +223,7 @@ editor.on("change",function(){
 
 Returns the new Tab HTML element created:
 
-```
+```javascript
 document.addEventListener("tab_created",function(e){
 	console.log("New tab's ID:"+e.detail.tab.id)
 })
@@ -233,7 +233,7 @@ document.addEventListener("tab_created",function(e){
 
 Returns the loaded Tab HTML element created:
 
-```
+```javascript
 document.addEventListener("tab_loaded",function(e){
 	console.log("Loaded tab's ID:"+e.detail.tab.id)
 })
@@ -243,7 +243,7 @@ document.addEventListener("tab_loaded",function(e){
 
 Returns the closed Tab HTML element created:
 
-```
+```javascript
 document.addEventListener("tab_closed",function(e){
 	console.log("Closed tab's ID:"+e.detail.tab.id)
 })
@@ -253,7 +253,7 @@ document.addEventListener("tab_closed",function(e){
 
 Returns the splitted screen element:
 
-```
+```javascript
 document.addEventListener("split_screen",function(e){
 	console.log("Splitted screen id:"+e.detail.screen.id)
 })
@@ -263,7 +263,7 @@ document.addEventListener("split_screen",function(e){
 
 Returns the closed screen element:
 
-```
+```javascript
 document.addEventListener("closed_screen",function(e){
 	console.log("Closed screen id:"+e.detail.screen.id)
 })
@@ -273,7 +273,7 @@ document.addEventListener("closed_screen",function(e){
 
 #### Dialogs
 
-```
+```javascript
 new g_dialog({
   id: "my_dialog",
   title: "Hello user",
@@ -289,7 +289,7 @@ new g_dialog({
 
 Create a notifcation by passing the title and content as 2 different arguments:
 
-```
+```javascript
 new Notification('This is a title!', 'And this a content 🚀');
 ```
 
@@ -297,7 +297,7 @@ new Notification('This is a title!', 'And this a content 🚀');
 
 Initializing a dropmenu:
 
-```
+```javascript
 const myDropMenu = new dropMenu({
 	id:"my_dropmenu"
 });
@@ -305,7 +305,7 @@ const myDropMenu = new dropMenu({
 
 Defining a buttons list:
 
-```
+```javascript
 myDropMenu.setList({
   "button": "Button",
   "list":{
@@ -316,7 +316,7 @@ myDropMenu.setList({
 
 Defining a custom list which you can use to display HTML content:
 
-```
+```javascript
 myDropMenu.setList({
   "button": "Button",
   "custom":"<p>Hello world</p>"
