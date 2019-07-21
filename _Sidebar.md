@@ -1,6 +1,3 @@
-
-- [Home](https://github.com/Graviton-Code-Editor/Graviton-App/wiki)
-
 **Documentation**
 
 - [API](https://github.com/Graviton-Code-Editor/Graviton-App/wiki/API)
