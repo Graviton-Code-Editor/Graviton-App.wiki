@@ -15,7 +15,7 @@ my_plugin.description;
 my_plugin.author;
 my_plugin.version;
 ```
-#### createData
+#### createData()
 This should be on top of code since it create the initial data. If already exists some data this will not overwrite it.
 ```javascript
 my_plugin.createData({
@@ -23,7 +23,7 @@ my_plugin.createData({
 })
 ```
 
-#### saveData
+#### saveData()
 This will always overwrite the existing data.
 ```javascript
 my_plugin.saveData({
@@ -31,19 +31,19 @@ my_plugin.saveData({
 })
 ```
 
-#### setData
+#### setData()
 This will only change a property value
 ```javascript
 my_plugin.setData('Something','wow')
 ```
 
-#### getData
+#### getData()
 This will return you the data.
 ```javascript
 my_plugin.getData()// {'Something':'wow'}
 ```
 
-#### deleteData
+#### deleteData()
 This will delete the data.
 Deleting all data:
 ```javascript
@@ -57,13 +57,13 @@ my_plugin.deleteData('Something')
 
 ### screens [object]
 
-#### add
+#### add()
 Create a new splitted screen:
 ```javascript
 screens.add()
 ```
 
-#### remove
+#### remove()
 Delete by id an splitted screen:
 ```javascript
 screens.remove('screen_id')
@@ -86,7 +86,7 @@ my_commander.close(); //Delete it
 #### commanders [object]
 Commanders aims to bring some default commanders:
 
-#### Terminal
+#### terminal()
 How to create or delete a terminal on the focused screen
 ```javascript
 commanders.terminal(); //Will open on the opened directory
@@ -98,7 +98,7 @@ commanders.terminal({
 commanders.closeTerminal(); //Close the current focused terminal
 ```
 
-#### remove
+#### remove()
 Delete by id an splitted screen:
 ```javascript
 screens.remove('screen_id')
@@ -139,14 +139,20 @@ Returns an object which contains info about the current filepath, it there is an
 
 Returns an object of the current editor focused, if there is editor focused it will return "empty"
 
+```javascript
+graviton.getCurrentEditor();
+/*
+{
+   editor:<codemirror_instace|undefined>,
+   id:'its_id',
+   object:html_object,
+   path:<'file_path_if_exists'|null>,
+   screen:'the_screen_id',
+   type:<text|image|free>
+}
+*/
+```
 
-
-| Properties| Description |
-| --------- | ---- |
-| id   | the HTML element ID |
-| editor 		| The Codemirror if has |
-| path     | the file's path if is a file |
-| screen | the screen's object where the editor is in |
 
 #### getCurrentDirectory()
 
@@ -156,29 +162,22 @@ Returns the absolute path of the current opened folder. if there isn't a folder 
 
 Returns an object with info about the host's operative system.
 
-| Properties| Description |
-| --------- | ---- |
-| codename   | The short name|
-| name 		| The full name|
+```javascript
+graviton.CurrentOS()
+/*
+{
+   codename:'darwin',
+   name:'MacOS'
+}
+
+*/
+```
 
 | Codename| Name |
 | --------- | ---- |
 | win32   | Windows |
 | darwin 		| MacOS |
 | linux | Linux |
-
-Example:
-```javascript
-graviton.currentOS()
-/* Returns:
-{
-codename:darwin,
-name:"MacOS"
-}
-or
-
-*/
-```
 
 #### openDevTools()
 
@@ -380,7 +379,7 @@ document.addEventListener("closed_screen",function(e){
 #### Dialogs
 
 ```javascript
-new g_dialog({
+new Dialog({
   id: "my_dialog",
   title: "Hello user",
   content: "This is my dialog",
