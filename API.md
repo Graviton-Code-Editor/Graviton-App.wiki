@@ -55,6 +55,55 @@ Deleting only a property
 my_plugin.deleteData('Something')
 ```
 
+### screens [object]
+
+#### add
+Create a new splitted screen:
+```javascript
+screens.add()
+```
+
+#### remove
+Delete by id an splitted screen:
+```javascript
+screens.remove('screen_id')
+```
+
+### commander [object]
+
+Create a new commander
+```javascript
+const my_commander = new commander({
+   id:'my_commander',
+   content:'Something!'
+},function(err){
+   if(!err) console.log("created!")
+})
+my_commander.close(); //Delete it
+
+```
+
+#### commanders [object]
+Commanders aims to bring some default commanders:
+
+#### Terminal
+How to create or delete a terminal on the focused screen
+```javascript
+commanders.terminal(); //Will open on the opened directory
+
+commanders.terminal({
+   path:'absolute_path'
+}); //Will open on the passed directory
+
+commanders.closeTerminal(); //Close the current focused terminal
+```
+
+#### remove
+Delete by id an splitted screen:
+```javascript
+screens.remove('screen_id')
+```
+
 ### graviton [object]
 
 #### getCurrentTheme()
