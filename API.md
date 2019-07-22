@@ -397,6 +397,22 @@ Create a notifcation by passing the title and content as 2 different arguments:
 ```javascript
 new Notification('This is a title!', 'And this a content 🚀');
 ```
+#### Windows
+
+Creating a window:
+
+```javascript
+const my_window = new Window({
+    id:'my:window1',
+    content:'This is a very big window! '
+})
+
+my_window.launch(); //Open the window
+
+my_window.close(); //Close the window
+
+closeWindow('my_window1'); //Close the window by passing the id
+```
 
 #### Dropmenus
 
