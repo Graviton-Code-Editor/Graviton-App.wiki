@@ -8,7 +8,6 @@ First, create your plugin's folder in the .graviton/plugins directory. It might 
 ```
 /.graviton  
 │
-└───/highlights
 └───/plugins
 |   |
 |   └───/myPlugin
