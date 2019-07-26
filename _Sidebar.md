@@ -3,10 +3,14 @@
 - [API](https://github.com/Graviton-Code-Editor/Graviton-App/wiki/API)
 - [.graviton](https://github.com/Graviton-Code-Editor/Graviton-App/wiki/.graviton)
 - [Publishing a plugin](https://github.com/Graviton-Code-Editor/plugins_list/blob/master/readme.md)
-- [XtermJS](https://xtermjs.org/docs/)
-- [Codemirror](https://codemirror.net/doc/manual.html)
 - **Tutorials**
-  - - [Basic Plugin](https://github.com/Graviton-Code-Editor/Graviton-App/wiki/Plugin-Example)
+
+  -  [Basic Plugin](https://github.com/Graviton-Code-Editor/Graviton-App/wiki/Plugin-Example)
+
+- **Useful**
+
+  - [XtermJS](https://xtermjs.org/docs/)
+  - [Codemirror](https://codemirror.net/doc/manual.html)
 
 **Contributing**
 
