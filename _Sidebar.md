@@ -6,7 +6,7 @@
 - [XtermJS](https://xtermjs.org/docs/)
 - [Codemirror](https://codemirror.net/doc/manual.html)
 - **Tutorials**
-  - - [Plugin example](https://github.com/Graviton-Code-Editor/Graviton-App/wiki/Plugin-Example)
+  - - [Basic Plugin](https://github.com/Graviton-Code-Editor/Graviton-App/wiki/Plugin-Example)
 
 **Contributing**
 
