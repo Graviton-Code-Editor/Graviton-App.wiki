@@ -316,6 +316,7 @@ document.addEventListener("file_saved",function(e){
 
 #### File modified
 
+<editor> refers to the focused codemirror instance
 Through the Codemirror API:
 
 ```javascript
