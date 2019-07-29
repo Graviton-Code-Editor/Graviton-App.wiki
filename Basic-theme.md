@@ -79,4 +79,10 @@ And then add it to the CSS property array in package.json:
 "css":["main.css"],
 ```
 
+Also add : 
+
+```
+"type":"custom_theme",
+```
+
 And then start typing your code 🚀 
