@@ -33,7 +33,6 @@ Inside package.json paste this:
    "version":"0.0.1",
    "author":"An hero",
    "description":"A cool theme!",
-   "folder":"myTheme",
    "highlight" : "default",
    "css":[],
    "colors": {
