@@ -40,7 +40,11 @@ my_plugin.setData('Something','wow')
 #### getData()
 This will return you the data.
 ```javascript
-my_plugin.getData()// {'Something':'wow'}
+my_plugin.getData(function(data){
+
+// {'Something':'wow'}
+
+})
 ```
 
 #### deleteData()
