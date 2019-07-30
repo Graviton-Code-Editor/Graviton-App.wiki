@@ -117,14 +117,14 @@ graviton.getCurrentTheme();
 //Dark
 ```
 
-#### setThemeByName()
+#### setTheme()
 
 Set's the theme by to the passed name
 
 Example: 
 
 ```javascript
-graviton.setThemeByName("Artic");
+graviton.setTheme("Artic");
 ```
 
 #### getSelectedText()
