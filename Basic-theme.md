@@ -34,6 +34,7 @@ Inside package.json paste this:
    "author":"An hero",
    "description":"A cool theme!",
    "folder":"myTheme",
+   "highlight" : "default",
    "css":[],
    "colors": {
     "primaryColor": "#222222",
