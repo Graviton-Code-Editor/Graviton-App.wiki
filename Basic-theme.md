@@ -5,6 +5,8 @@ This is a short explanation of how to make a theme.
 
 First, create your theme's folder in the .graviton/plugins directory. It might look like:
 
+Note: The plugin folder should be called as the theme.
+
 ```
 /.graviton  
 │
