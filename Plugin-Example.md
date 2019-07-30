@@ -5,6 +5,8 @@ This is a short explanation of how to make a simple plugin.
 
 First, create your plugin's folder in the .graviton/plugins directory. It might look like:
 
+Note: The plugin folder should be called as the plugin.
+
 ```
 /.graviton  
 │
@@ -34,7 +36,6 @@ Inside package.json paste this:
    "version":"0.0.1",
    "author":"An hero",
    "description":"A super plugin!",
-   "folder":"myPlugin",
    "main":"main.js",
    "css":[]
 }   
