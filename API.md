@@ -392,11 +392,25 @@ new Dialog({
 
 #### Notifications
 
-Create a notifcation by passing the title and content as 2 different arguments:
+Create a simple notifcation by passing the title and content as 2 different arguments:
 
 ```javascript
 new Notification('This is a title!', 'And this a content 🚀');
 ```
+
+You can also pass an object as third argument which represents the buttons:
+
+```javascript
+new Notification('This is a title!', 'And this a content 🚀',{
+  "Click me":function(){
+     console.log('Do something');
+  },
+  "Click me too":function(){
+     console.log('Do something else');
+  }
+});
+```
+
 #### Windows
 
 Creating a window:
