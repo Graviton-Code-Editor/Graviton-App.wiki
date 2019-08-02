@@ -7,4 +7,8 @@ Thanks for your interest in Graviton Project in advance. This wiki aims to help 
 * [Installing plugins](https://github.com/Graviton-Code-Editor/Graviton-App/blob/master/PLUGINS.md)
 * [Code of conduct](https://github.com/Graviton-Code-Editor/Graviton-App/blob/master/CODE_OF_CONDUCT.md) 
 
+## Ideas for contributors
+
+* A plugin for live collaboration
+
 ### More coming soon
