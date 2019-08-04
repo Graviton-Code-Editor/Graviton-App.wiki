@@ -425,6 +425,23 @@ const my_noti = new Notification({
 
 my_noti.close(); //Force it's close
 ```
+#### Tabs
+Creating a tab
+```javascript
+const my_tab = new Tab({
+    id:'my_tab1',
+    type:'free',
+    name:'Hello World',
+    data:'Initial content'
+}) 
+
+my_tab.setData('A new content') //Setting a new content
+
+closeTab('my_tab1_freeTab') //Closing the tab by passing it's ID + '_freeTab'
+
+loadTab(document.getElementById('my_tab1_freeTab')) //Load the tab by passing it's HTML element
+
+```
 
 #### Windows
 
