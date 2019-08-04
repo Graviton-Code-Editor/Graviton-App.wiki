@@ -399,18 +399,27 @@ new Dialog({
 Create a simple notifcation by passing the title and content as 2 different arguments:
 
 ```javascript
-new Notification('This is a title!', 'And this a content 🚀');
+new Notification({
+  title:'This is a title!',
+  content:'And this is a content 🚀',
+});
+
 ```
 
 You can also pass an object as third argument which represents the buttons:
 
 ```javascript
-new Notification('This is a title!', 'And this a content 🚀',{
-  "Click me":function(){
-     console.log('Do something');
-  },
-  "Click me too":function(){
-     console.log('Do something else');
+new Notification({
+  title:'Custom notification!',
+  content:'This is a content',
+  delay:10000, // 10 seconds of life
+  buttons:{
+     "Click me":function(){
+        console.log('Do something');
+     },
+     "Click me too":function(){
+        console.log('Do something else');
+     }
   }
 });
 ```
