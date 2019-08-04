@@ -409,7 +409,7 @@ new Notification({
 You can also pass an object as third argument which represents the buttons:
 
 ```javascript
-new Notification({
+const my_noti = new Notification({
   title:'Custom notification!',
   content:'This is a content',
   delay:10000, // 10 seconds of life
@@ -422,6 +422,8 @@ new Notification({
      }
   }
 });
+
+my_noti.close(); //Force it's close
 ```
 
 #### Windows
