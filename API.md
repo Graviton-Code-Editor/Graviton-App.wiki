@@ -414,12 +414,12 @@ const my_noti = new Notification({
   content:'This is a content',
   delay:10000, // 10 seconds of life
   buttons:{
-     "Click me":function(){
-        console.log('Do something');
-     },
-     "Click me too":function(){
-        console.log('Do something else');
-     }
+     "Click":{
+      click:function(){
+        console.log("Do something")
+      }
+    },
+    "Close":{} //Do nothing
   }
 });
 
