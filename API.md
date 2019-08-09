@@ -476,7 +476,9 @@ Defining a buttons list:
 myDropMenu.setList({
   "button": "Button",
   "list":{
-  	"Click me!":"console.log('You clicked me!')"
+     "Click me!":{
+        click:()=> console.log("Clicked!")
+      }
   }
 })
 ```
