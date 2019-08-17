@@ -17,6 +17,7 @@ Note: The plugin folder should be called as the plugin.
 └───/plugins_db
 |   config.json
 |   log.json
+|   market.json
 ```
 
 Now, move inside your plugin and create two files, like:
