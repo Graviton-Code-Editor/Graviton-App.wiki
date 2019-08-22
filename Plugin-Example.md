@@ -1,5 +1,7 @@
 This is a short explanation of how to make a simple plugin.
 
+**Working example**: https://github.com/Graviton-Code-Editor/Plugin-Example
+### 
 **Prerequisites:**
 * Graviton v1.0.3+
 
