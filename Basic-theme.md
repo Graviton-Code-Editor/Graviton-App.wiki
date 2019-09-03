@@ -1,7 +1,7 @@
 This is a short explanation of how to make a theme.
 
 **Prerequisites:**
-* Graviton v1.0.3+
+* Graviton v1.1.0+
 
 First, create your theme's folder in the .graviton/plugins directory. It might look like:
 
