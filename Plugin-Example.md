@@ -3,7 +3,7 @@ This is a short explanation of how to make a simple plugin.
 **Working example**: https://github.com/Graviton-Code-Editor/Plugin-Example
 ### 
 **Prerequisites:**
-* Graviton v1.0.3+
+* Graviton v1.1.0+
 
 First, create your plugin's folder in the .graviton/plugins directory. It might look like:
 
