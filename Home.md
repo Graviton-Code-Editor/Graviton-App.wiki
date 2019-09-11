@@ -1,5 +1,7 @@
 Thanks for your interest in Graviton Project in advance. This wiki aims to help you contributing to the Graviton Project, not just directly to the source, but also making plugins, themes... 
 
+The contents of this wiki may not be usable on the last public release of Graviton.
+
 ## Useful links
 
 * [Translating Graviton](https://github.com/Max1Truc/gth)
