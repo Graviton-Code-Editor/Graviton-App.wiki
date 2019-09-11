@@ -1,3 +1,18 @@
+### Plugin's package.json
+List of used properties:
+
+| Property  | Type | Description | Plugin / Theme|
+| --------- | ---- |  ---- |  ---- |
+| name | string | Must the same name as the folder. | both |
+| version | string  | See [Semver](https://semver.org/) | both |
+| author | string  | Author name | both |
+| description | string  | A brief description. | both |
+| main | string  | Relative path to the main JavaScript file | Plugin|
+| highlight | string  | Codemirror theme to use | Theme |
+| colors| object | List of CSS variables with it's values| Theme |
+| css | array | Array of relative paths to CSS files | Both |
+| type| string| Indicate if the theme has custom CSS | Theme |
+
 ### Plugin instance
 Our plugin instance will allow us to save,load,remove data locally in a easy way.
 
