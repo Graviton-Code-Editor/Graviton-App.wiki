@@ -447,7 +447,7 @@ const my_tab = new Tab({
     id:'my_tab1',
     type:'free',
     name:'Hello World',
-    data:'Initial content'
+    data:'<h2>Initial content</h2>'
 }) 
 
 my_tab.setData('A new content') //Setting a new content
