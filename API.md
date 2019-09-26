@@ -464,7 +464,7 @@ Creating a window:
 
 ```javascript
 const my_window = new Window({
-    id:'my:window1',
+    id:'my_window1',
     content:'This is a very big window! '
 })
 
