@@ -148,7 +148,7 @@ graviton.setTheme("Artic");
 
 #### getSelectedText()
 
-Returns the current selected text as string, if there is no selected it will return <null>
+Returns the current selected text as string, if there is no selected it will return null
 
 #### getCurrentFile()
 
@@ -390,6 +390,22 @@ Returns the closed screen element:
 ```javascript
 document.addEventListener("closed_screen",function(e){
 	console.log("Closed screen id:"+e.detail.screen.id)
+})
+```
+
+#### Loaded project
+
+Returns loaded project:
+
+```javascript
+document.addEventListener("loaded_project",function(e){
+	console.log(e.detail)
+	/*
+	
+	path:"something/something",
+	name:"Directory name"
+	
+	*/
 })
 ```
 
