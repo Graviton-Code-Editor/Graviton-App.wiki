@@ -1,4 +1,3 @@
-(Graviton 1.2.0)
 
 Thanks for your interest in Graviton Project in advance. This wiki aims to help you contributing to the Graviton Project, not just directly to the source, but also making plugins, themes... 
 
