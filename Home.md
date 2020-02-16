@@ -1,3 +1,5 @@
+(Graviton 1.2.0)
+
 Thanks for your interest in Graviton Project in advance. This wiki aims to help you contributing to the Graviton Project, not just directly to the source, but also making plugins, themes... 
 
 Graviton  v2 is going to a full remake from ground up, don't expect old plugins and themes to work as they did, in the new version.

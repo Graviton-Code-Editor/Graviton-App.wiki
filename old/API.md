@@ -490,7 +490,16 @@ my_window.close(); //Close the window
 
 closeWindow('my_window1'); //Close the window by passing the id
 ```
+#### Controls
 
+Creating Control (which refers to a button on the bottom of a screen):
+
+```javascript
+new Control({
+  text:"Some text",
+  hint:"Something"
+})
+```
 #### Dropmenus
 
 Initializing a dropmenu:
