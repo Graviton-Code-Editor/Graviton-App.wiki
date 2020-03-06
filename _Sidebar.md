@@ -1,6 +1,10 @@
 **Documentation**
 
-* [Graviton introduction](https://github.com/Graviton-Code-Editor/Graviton-App/wiki/introduction)
+* [Introduction](https://github.com/Graviton-Code-Editor/Graviton-App/wiki/introduction)
+
+**Tutorials**
+
+* [Sample Plugin](https://github.com/Graviton-Code-Editor/Graviton-App/wiki/tutorials/Sample Plugin.md)
 
 **Contributing**
 
