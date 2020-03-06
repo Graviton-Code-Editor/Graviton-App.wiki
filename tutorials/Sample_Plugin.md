@@ -14,7 +14,7 @@ It must have at least 2 properties ( just for now ).
 * name
 * main
 
-Peropert `main` refers to the location of your main.js file.
+Property `main` refers to the location of your main.js file.
 
 3. Create our main file, wherever you want, I'm going to create it in the root folder.
 
