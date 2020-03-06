@@ -4,7 +4,7 @@ This guide is to show you how a basic plugin works in Graviton version 2.X.
 
 Graviton plugins are like most of NPM packages, they have it's own package.json, and also it's main JavaScript file.
 
-1. Create the project folder in [.graviton2](https://github.com/Graviton-Code-Editor/Graviton-App/wiki/.graviton2.md)/plugins.
+1. Create the project folder in [.graviton2](https://github.com/Graviton-Code-Editor/Graviton-App/wiki/.graviton2)/plugins.
 
 `$ mkdir SamplePlugin`
 `$ cd SamplePlugin`
