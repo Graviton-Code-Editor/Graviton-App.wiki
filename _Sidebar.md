@@ -4,7 +4,7 @@
 
 **Tutorials**
 
-* [Sample Plugin](https://github.com/Graviton-Code-Editor/Graviton-App/wiki/Sample_Plugin)
+* [Sample Plugin](https://github.com/Graviton-Code-Editor/Graviton-App/wiki/Sample-Plugin)
 
 **Contributing**
 
