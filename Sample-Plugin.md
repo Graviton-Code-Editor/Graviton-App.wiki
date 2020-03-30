@@ -24,10 +24,10 @@ Property `main` refers to the location of your main.js file.
 
 ```javascript
 function entry(API){
-  new API.Notification({
-    title:'A cool notification!',
-    content:'Some content :)'
-  })
+	new API.Notification({
+		title:'A cool notification!',
+		content:'Some content :)'
+	})
 }
 
 module.exports = { entry }
