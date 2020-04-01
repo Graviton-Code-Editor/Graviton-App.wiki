@@ -1,4 +1,4 @@
-The Dialog constructor just needs an object with two properties.
+A dialog can be created using the Window constructor.
 
 A simple example:
 

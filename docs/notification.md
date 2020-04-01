@@ -31,7 +31,7 @@ function entry( API ){
 ```
 
 * title: the title of the notification
-* content: it's the body of it
+* content: the body of the notification
 * buttons: list of buttons
-	* label: Text of the button
-	* action: function executed on the button's click.
+	* label: text of the button
+	* action: function executed when the button is clicked

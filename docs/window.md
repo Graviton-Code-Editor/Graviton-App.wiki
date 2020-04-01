@@ -1,4 +1,4 @@
-The Window constructor allows you to open windows inside Graviton it self, Graviton it self uses this for Settings and Welcome windows.
+The Window constructor allows you to open windows inside Graviton itself, Graviton internally uses this for the Settings and Welcome windows.
 
 A simple example:
 
@@ -17,11 +17,11 @@ function entry(API){
 }
 ```
 
-The Window constructors takes only one object as argument, you must pass the component via the component property.
+The Window constructors takes only one object as argument; you must pass the component via the component property.
 
 Properties:
 * component: refers to the puffin component you want to display
-* title (optional): for debug purposes
+* title (optional): for debuging purposes
 * height (optional):  custom window's height
 * width (optional):  custom window's width
 
