@@ -11,14 +11,16 @@ Graviton plugins are like most of NPM packages, they have it's own package.json,
 
 2. Now, let's create our package.json ( You can use `npm init` if you wish.)
 It must have at least 2 properties ( just for now ).
-* name
+* name: name of your plugin, it cannot contain spaces
+* id: more specific name
 * main:  refers to the location of your main.js file.
 * mainDev (optional): indicates the main.js file if graviton is in development mode
 
 Example:
 ```json
 {
-	"name":"my-plugin",
+	"name":"myPlugin",
+	"id":"my-plugin",
 	"main":"main.js",
 	"mainDev":"main.js"
 }
