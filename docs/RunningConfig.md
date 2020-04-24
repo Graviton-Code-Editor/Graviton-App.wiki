@@ -14,7 +14,7 @@ You can also bind functions to the app events.
 
 ```javascript
 function entry(API){
-	API.RunningConfig.on('aTabHasBeenSaved',function({tabElement}){
+	API.RunningConfig.on('aTabHasBeenSaved',function({ tabElement }){
 		console.log(tabElement)
 	})
 }

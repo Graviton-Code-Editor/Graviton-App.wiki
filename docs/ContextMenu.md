@@ -6,7 +6,7 @@ Example:
 ```javascript
 function entry(API){
 	const myContextMenu = new API.ContextMenu({
-		list:[
+		list: [
 			{
 				label:'Option 1',
 				action(){
@@ -14,9 +14,9 @@ function entry(API){
 				}
 			}
 		],
-		parent:document.body,
-		x:100,
-		y:100
+		parent: document.body,
+		x: 100,
+		y: 100
 	})
 }
 ```
@@ -35,7 +35,7 @@ Example using event instead of x and y:
 function entry(API){
 	document.getElementById("App").onclick = (e)=>{
 		const myContextMenu = new API.ContextMenu({
-			list:[
+			list: [
 				{
 					label:'Option 1',
 					action(){
@@ -43,8 +43,8 @@ function entry(API){
 					}
 				}
 			],
-			parent:document.body,
-			event:e
+			parent: document.body,
+			event: e
 		})
 	}
 }

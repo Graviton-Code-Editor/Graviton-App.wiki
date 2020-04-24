@@ -1,4 +1,4 @@
-Graviton uses a lot puffin.state instances. It's an easy way to manage reactive objects and events.
+Graviton uses a lot Puffin's state instances. It's an easy way to manage reactive objects and events.
 
 1. Create your object instance
 2. Create a watcher for the key "someData"; every time its value is changed it will execute your function

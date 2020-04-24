@@ -1,5 +1,6 @@
 **Documentation**
 
+* [Home](/)
 * [Introduction](introduction)
 
 **Tutorials**

@@ -5,7 +5,7 @@ You can create one like:
 ```javascript
 function entry(API){
 	new API.StatusBarItem({
-		label:'Click me',
+		label: 'Click me',
 		action(){
 			console.log('You clicked me :)')
 		}
@@ -16,7 +16,7 @@ The action function will be executed when the button is clicked. The first argum
 ```javascript
 function entry(API){
 	new API.StatusBarItem({
-		label:'Click me',
+		label: 'Click me',
 		action(e){
 			console.log('The click event: ',e)
 		}

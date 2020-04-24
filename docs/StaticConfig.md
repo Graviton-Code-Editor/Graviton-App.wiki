@@ -9,10 +9,6 @@ function entry(API){
 ```
 This will print the user's theme preference name
 
-
-As said, it also manages some events:
-
-
 You can also bind events to a specific keyword.
 
 ```javascript

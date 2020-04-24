@@ -2,7 +2,9 @@ This guide is to show you how a basic plugin works in Graviton version 2.X.
 
 > **Note**: Plugins in v2.X works slight different compared to v1.X.
 
-Graviton plugins are like most of NPM packages, they have it's own package.json, and also it's main JavaScript file.
+Graviton plugins are like most of NPM packages, they have it's own package.json, and it's main JavaScript file.
+
+[A working example](https://github.com/Graviton-Code-Editor/sample-plugin)
 
 1. Create the project folder in [.graviton2](https://github.com/Graviton-Code-Editor/Graviton-App/wiki/concepts/.graviton2.md)/plugins.
 
@@ -13,20 +15,22 @@ Graviton plugins are like most of NPM packages, they have it's own package.json,
 It must have at least 2 properties ( just for now ).
 * name: name of your plugin, it cannot contain spaces
 * id: more specific name
-* main:  refers to the location of your main.js file.
-* mainDev (optional): indicates the main.js file if graviton is in development mode
+* main:  refers to the location of your main file.
+* mainDev: indicates the main file when the plugin is being developed
+* mainSrc: indicates the main file in the source code
 
 Example:
 ```json
 {
-	"name":"myPlugin",
-	"id":"my-plugin",
+	"name":"SamplePlugin",
+	"id":"sample-plugin",
 	"main":"main.js",
+	"mainSrc":"main.js",
 	"mainDev":"main.js"
 }
 ```
 
-3. Create our main file, wherever you want, I'm going to create it in the root folder.
+3. Create the main file, wherever you want, I'm going to create it in the root folder.
 
 `touch main.js`
 

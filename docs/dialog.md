@@ -6,8 +6,8 @@ A simple example:
 function entry(API){
 	
 	const myDialog = new API.Window({
-		tite:'My dialog',
-		content:'Here it goes the body'
+		tite: 'My dialog',
+		content: 'Here it goes the body'
 	})
 	
 	myDialog.launch()

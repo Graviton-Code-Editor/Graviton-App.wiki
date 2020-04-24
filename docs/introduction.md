@@ -5,7 +5,7 @@ This is a work in progress.
 Resources:
 * 🏃‍♀️ [RunningConfig](RunningConfig)
 * 🗃 [StaticConfig](StaticConfig)
-* 👩‍🎤[Puffin state](puffin.state)
+* 👩‍🎤[Puffin state](PuffinState)
 * 🅰[Menu](Menu)
 * 📣[Notification](Notification)
 * 🖼[Window](Window)
