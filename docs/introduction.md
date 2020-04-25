@@ -12,6 +12,3 @@ Resources:
 * 🎰[Dialog](Dialog)
 * 🗾[StatusBarItem](StatusBarItem)
 * ✈[ContextMenu](ContextMenu)
-
-Tutorials:
-* 1️⃣ [Sample Plugin](Sample-Plugin)
