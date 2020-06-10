@@ -7,6 +7,7 @@ Resources:
 * 🗃 [StaticConfig](StaticConfig)
 * 👩‍🎤[Puffin state](PuffinState)
 * 🅰[Menu](Menu)
+* 🥅 [Tab](tab)
 * 📣[Notification](Notification)
 * 🖼[Window](Window)
 * 🎰[Dialog](Dialog)
