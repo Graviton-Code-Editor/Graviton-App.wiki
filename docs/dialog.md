@@ -37,7 +37,7 @@ function entry(API){
 	
 	const myDialog = new API.Dialog({
 		tite: 'My dialog',
-		component: API.puffin.element`<p>Hello  World</p>`,
+		component: ()=> API.puffin.element`<p>Hello  World</p>`,
 		height: '100px',
 		width: '100px'
 	})

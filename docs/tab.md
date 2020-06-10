@@ -8,9 +8,7 @@ This will open a tab with "Hello World" as its content:
 ```javascript
 function entry(API){
 	
-	const myComponent = API.puffin.element`
-		<p>Hello World</p>
-	`
+	const myComponent = () => API.puffin.element`<p>Hello World</p>`
 	
 	new API.Tab({
 		title: 'My tab',
