@@ -4,7 +4,7 @@ You can access its data, but I don't recommend you modify them since it contains
 
 ```javascript
 function entry(API){
-	console.log(API.StaticConfig.data.theme) //Night
+  console.log(API.StaticConfig.data.theme) //Night
 }
 ```
 This will print the user's theme preference name
@@ -13,8 +13,8 @@ You can also bind events to a specific keyword.
 
 ```javascript
 function entry(API){
-	API.StaticConfig.keyChanged('theme', newTheme => {
-		console.log(`Theme ${newTheme} has been selected`)
-	})
+  API.StaticConfig.keyChanged('theme', newTheme => {
+    console.log(`Theme ${newTheme} has been selected`)
+  })
 }
 ```

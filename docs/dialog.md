@@ -4,13 +4,13 @@ A simple example:
 
 ```javascript
 function entry(API){
-	
-	const myDialog = new API.Dialog({
-		tite: 'My dialog',
-		content: 'Here it goes the body'
-	})
-	
-	myDialog.launch() 
+
+  const myDialog = new API.Dialog({
+    tite: 'My dialog',
+    content: 'Here it goes the body'
+  })
+
+  myDialog.launch() 
 }
 ```
 
@@ -31,14 +31,14 @@ A simple example:
 
 ```javascript
 function entry(API){
-	
-	const myDialog = new API.Dialog({
-		tite: 'My dialog',
-		component: () => API.puffin.element`<p>Hello  World</p>`,
-		height: '100px',
-		width: '100px'
-	})
-	
-	myDialog.launch()
+
+  const myDialog = new API.Dialog({
+    tite: 'My dialog',
+    component: () => API.puffin.element`<p>Hello  World</p>`,
+    height: '100px',
+    width: '100px'
+  })
+
+  myDialog.launch()
 }
 ```

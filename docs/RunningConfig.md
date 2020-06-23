@@ -4,7 +4,7 @@ You can read its data, but I don't recommend you to modify its data since it cou
 Example:
 ```javascript
 function entry(API){
-	console.log(API.RunningConfig.data.focusedTab)
+  console.log(API.RunningConfig.data.focusedTab)
 }
 ```
 
@@ -14,9 +14,9 @@ You can also bind functions to the app events.
 
 ```javascript
 function entry(API){
-	API.RunningConfig.on('aTabHasBeenSaved',({ tabElement }) => {
-		console.log(tabElement)
-	})
+  API.RunningConfig.on('aTabHasBeenSaved',({ tabElement }) => {
+    console.log(tabElement)
+  })
 }
 ```
 This binds a function to the event 'aTabHasBeenSaved.' Whenever a tab (file) has been saved it will execute your function, so it will print the tab's element which just got saved.

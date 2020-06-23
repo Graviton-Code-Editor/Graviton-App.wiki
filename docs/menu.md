@@ -4,21 +4,21 @@ Simple example:
 
 ```javascript
 new Menu({
-	button:'My menu',
-	list:[
-		{
-			label:'Option 1',
-			action(){
-				console.log('Clicked option 1')
-			}
-		},
-		{
-			label:'Option 2',
-			action(){
-				console.log('Clicked option 2')
-			}
-		}
-	]
+  button:'My menu',
+  list:[
+    {
+      label:'Option 1',
+      action(){
+        console.log('Clicked option 1')
+      }
+    },
+    {
+      label:'Option 2',
+      action(){
+        console.log('Clicked option 2')
+      }
+    }
+  ]
 })
 ```
 
@@ -26,26 +26,26 @@ Now with a submenu:
 
 ```javascript
 new Menu({
-	button:'My menu',
-	list:[
-		{
-			label:'My options',
-			list:[
-				{
-					label:'Option 1',
-					action(){
-						console.log('Clicked option 1')
-					}
-				},
-				{
-					label:'Option 2',
-					action(){
-						console.log('Clicked option 2')
-					}
-				}
-			]
-		}
-	]
+  button:'My menu',
+  list:[
+    {
+      label:'My options',
+      list:[
+        {
+          label:'Option 1',
+          action(){
+            console.log('Clicked option 1')
+          }
+        },
+        {
+          label:'Option 2',
+          action(){
+            console.log('Clicked option 2')
+          }
+        }
+      ]
+    }
+  ]
 })
 ```
 

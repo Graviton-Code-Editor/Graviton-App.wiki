@@ -4,14 +4,14 @@ A simple example:
 
 ```javascript
 function entry(API){
-	
-	const myComponent = () => API.puffin.element`<p>Hello World</p>`
-	
-	const myWindow = new API.Window({
-		component: myComponent
-	})
-	
-	myWindow.launch()
+
+  const myComponent = () => API.puffin.element`<p>Hello World</p>`
+
+  const myWindow = new API.Window({
+    component: myComponent
+  })
+
+  myWindow.launch()
 }
 ```
 

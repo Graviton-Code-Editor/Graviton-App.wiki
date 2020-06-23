@@ -28,9 +28,9 @@ Now, let's create our package.json ( You can use `npm init` if you wish.)
 Example:
 ```json
 {
-	"name": "SamplePlugin",
-	"id": "sample-plugin",
-	"main" :"main.js",
+  "name": "SamplePlugin",
+  "id": "sample-plugin",
+  "main" :"main.js",
 }
 ```
 
@@ -46,10 +46,10 @@ Paste this code in the `main.js`:
 
 ```javascript
 function entry(API){
-	new API.Notification({
-		title: 'A cool notification!',
-		content: 'Some content :)'
-	})
+  new API.Notification({
+    title: 'A cool notification!',
+    content: 'Some content :)'
+  })
 }
 
 module.exports = { entry }

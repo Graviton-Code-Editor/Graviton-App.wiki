@@ -11,12 +11,12 @@ Constructor properties:
 The action function will be executed when the button is clicked. The first argument is the click event.
 ```javascript
 function entry(API){
-	new API.StatusBarItem({
-		label: 'Click me',
-		action(e){
-			console.log('The click event: ',e)
-		}
-	})
+  new API.StatusBarItem({
+    label: 'Click me',
+    action(e){
+      console.log('The click event: ',e)
+    }
+  })
 }
 ```
 
@@ -24,13 +24,13 @@ You can make use of the `important` property to highlight the button:
 
 ```javascript
 function entry(API){
-	new API.StatusBarItem({
-		label: 'Button',
-		important: true,
-		action(){
-			//action
-		}
-	})
+  new API.StatusBarItem({
+    label: 'Button',
+    important: true,
+    action(){
+      //action
+    }
+  })
 }
 ```
 
@@ -38,12 +38,12 @@ You can also bind an action when right-clicking the button:
 
 ```javascript
 function entry(API){
-	new API.StatusBarItem({
-		label: 'Button',
-		contextAction(){
-			console.log('Right clicked the button.')
-		}
-	})
+  new API.StatusBarItem({
+    label: 'Button',
+    contextAction(){
+      console.log('Right clicked the button.')
+    }
+  })
 }
 ```
 
@@ -51,10 +51,10 @@ Show a text when hovering the button:
 
 ```javascript
 function entry(API){
-	new API.StatusBarItem({
-		label: 'Button',
-		hint: 'This is a very cool button'
-	})
+  new API.StatusBarItem({
+    label: 'Button',
+    hint: 'This is a very cool button'
+  })
 }
 ```
 
@@ -62,9 +62,9 @@ Move the button to the right side of the status bar:
 
 ```javascript
 function entry(API){
-	new API.StatusBarItem({
-		label: 'Button',
-		position: 'right'
-	})
+  new API.StatusBarItem({
+    label: 'Button',
+    position: 'right'
+  })
 }
 ```

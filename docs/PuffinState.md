@@ -7,11 +7,11 @@ Graviton uses a lot Puffin's state instances. It's an easy way to manage reactiv
 ```javascript
 
 const myState = new puffin.state({
-	someData: true
+  someData: true
 })
 
 myState.keyChanged('someData', newValue => {
-	console.log(`someData has a new value -> ${newValue}`)
+  console.log(`someData has a new value -> ${newValue}`)
 })
 
 myState.data.someData = 'Graviton'
@@ -28,7 +28,7 @@ You can also create your own events:
 const myState = new puffin.state({})
 
 myState.on('sayHello',() => {
-	console.log('hello!')
+  console.log('hello!')
 })
 
 myState.emit('sayHello')

@@ -7,13 +7,13 @@ This will open a tab with "Hello World" as its content:
 
 ```javascript
 function entry(API){
-	
-	const myComponent = () => API.puffin.element`<p>Hello World</p>`
-	
-	new API.Tab({
-		title: 'My tab',
-		component: myComponent
-	})
+
+  const myComponent = () => API.puffin.element`<p>Hello World</p>`
+
+  new API.Tab({
+    title: 'My tab',
+    component: myComponent
+  })
 }
 ```
 You must pass an object with the title property and the main component.

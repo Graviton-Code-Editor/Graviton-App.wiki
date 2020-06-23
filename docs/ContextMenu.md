@@ -4,20 +4,20 @@ Example:
 
 ```javascript
 function entry(API){
-	const myContextMenu = new API.ContextMenu({
-		list: [
-			{
-				label:'Option 1',
-				action(){
-					console.log('Clicked option 1')
-				}
-			}
-		],
-		parent: document.body,
-		x: 100,
-		y: 100
-	})
-}
+  const myContextMenu = new API.ContextMenu({
+    list: [
+      {
+        label:'Option 1',
+        action(){
+          console.log('Clicked option 1')
+        }
+      }
+    ],
+    parent: document.body,
+    x: 100,
+    y: 100
+  })
+  }
 ```
 
 You must pass an object with some properties:
@@ -32,18 +32,18 @@ Example using event instead of x and y:
 
 ```javascript
 function entry(API){
-	document.getElementById('App').onclick = e => {
-		const myContextMenu = new API.ContextMenu({
-			list: [
-				{
-					label:'Option 1',
-					action(){
-						console.log('Clicked option 1')
-					}
-				}
-			],
-			parent: document.body,
-			event: e
-		})
-	}
+  document.getElementById('App').onclick = e => {
+    const myContextMenu = new API.ContextMenu({
+      list: [
+        {
+          label:'Option 1',
+          action(){
+            console.log('Clicked option 1')
+          }
+        }
+      ],
+      parent: document.body,
+      event: e
+    })
+    }
 }
