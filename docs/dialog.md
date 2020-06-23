@@ -27,9 +27,6 @@ Returns:
 * launch(): method to open the window
 * close(): method to close the window
 
-
-A more advanced example:
-
 A simple example:
 
 ```javascript
@@ -37,7 +34,7 @@ function entry(API){
 	
 	const myDialog = new API.Dialog({
 		tite: 'My dialog',
-		component: ()=> API.puffin.element`<p>Hello  World</p>`,
+		component: () => API.puffin.element`<p>Hello  World</p>`,
 		height: '100px',
 		width: '100px'
 	})

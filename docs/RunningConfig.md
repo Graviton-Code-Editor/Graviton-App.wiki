@@ -14,7 +14,7 @@ You can also bind functions to the app events.
 
 ```javascript
 function entry(API){
-	API.RunningConfig.on('aTabHasBeenSaved',function({ tabElement }){
+	API.RunningConfig.on('aTabHasBeenSaved',({ tabElement }) => {
 		console.log(tabElement)
 	})
 }
@@ -41,14 +41,5 @@ There are also commands, which are events you can emit to do certain things:
 * command.closeCurrentPanel
 * command.openCommandPrompt
 
-You can also bind events to a specific keyword.
-
-```javascript
-function entry(API){
-	API.RunningConfig.keyChanged('focusedTab',()=>{
-		console.log('Focused a new tab')
-	})
-}
-```
 
 

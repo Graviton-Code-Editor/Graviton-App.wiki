@@ -13,7 +13,7 @@ You can also bind events to a specific keyword.
 
 ```javascript
 function entry(API){
-	API.StaticConfig.keyChanged('theme',()=>{
+	API.StaticConfig.keyChanged('theme',() => {
 		console.log('A new theme has been selected')
 	})
 }
