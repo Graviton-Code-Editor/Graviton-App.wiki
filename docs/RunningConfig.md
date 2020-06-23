@@ -40,6 +40,3 @@ There are also commands, which are events you can emit to do certain things:
 * command.closeCurrentTab
 * command.closeCurrentPanel
 * command.openCommandPrompt
-
-
-

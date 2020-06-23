@@ -1,6 +1,6 @@
 StaticConfig is a reactive object with the user's configuration, such as their theme preference. It also manages various events.
 
-You can access its data, but I don't recommend you modify them except if its really needed since they are the user's preferences.
+You can access its data, but I don't recommend you modify them since it contains thes user's preferences.
 
 ```javascript
 function entry(API){
@@ -13,8 +13,8 @@ You can also bind events to a specific keyword.
 
 ```javascript
 function entry(API){
-	API.StaticConfig.keyChanged('theme',() => {
-		console.log('A new theme has been selected')
+	API.StaticConfig.keyChanged('theme', newTheme => {
+		console.log(`Theme ${newTheme} has been selected`)
 	})
 }
 ```
