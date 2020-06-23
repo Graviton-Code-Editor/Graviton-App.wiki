@@ -13,3 +13,4 @@ Resources:
 * 🎰[Dialog](Dialog)
 * 🗾[StatusBarItem](StatusBarItem)
 * ✈[ContextMenu](ContextMenu)
+* 🧱 [Explorer](explorer)
