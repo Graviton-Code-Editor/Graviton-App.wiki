@@ -1,11 +1,10 @@
-
 **Note**: Plugins in v2.X works slight different compared to v1.X.
 
 [👉 Sample plugin](https://github.com/Graviton-Code-Editor/sample-plugin)
 
 ### Setup
 
-Create the project folder in your [.graviton2](https://github.com/Graviton-Code-Editor/Graviton-App/wiki/concepts/.graviton2.md)/plugins.
+Create the project folder in your [.graviton2](https://github.com/Graviton-Code-Editor/Graviton-App/wiki/docs/.graviton2.md)/plugins.
 
 Create the plugin folder, you can name it as you wish.
 ```shell

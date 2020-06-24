@@ -1,6 +1,4 @@
-You can access the whole API from the entry function in your plugin.
-
-This is a work in progress.
+You can access all these resources from the entry function.
 
 Resources:
 * 🏃‍♀️ [RunningConfig](RunningConfig)
