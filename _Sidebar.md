@@ -14,5 +14,5 @@
 **About**
 
 * [License](https://github.com/Graviton-Code-Editor/Graviton-App/blob/master/LICENSE.md)
-* [Webiste](https://graviton.ml)
+* [Webiste](https://graviton.netlify.app)
 
