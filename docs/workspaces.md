@@ -8,15 +8,15 @@ Graviton's workspaces are a way to organize some folders in a unic group, you ca
 
 ## How can I open them?
 
-From the Welcoe window go under the "Workspaces" section and there you have your configured workspaces. 
+From the Welcome window go under the "Workspaces" section and there you have your configured workspaces. 
 
-By rightclicking on them you can rename or remove them from the registry.
+By right-clicking on them you can rename or remove them from the registry.
 
 ## How can I add unique settings?
 
 Graviton's workspaces are basically JSON files. 
 
-A example:
+Example:
 
 ```json
 {
