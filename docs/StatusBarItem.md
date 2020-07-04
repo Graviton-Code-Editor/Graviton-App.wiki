@@ -77,7 +77,7 @@ function entry(API){
   new API.StatusBarItem({
      component(){
         return API.puffin.element`
-           <span>lol</span>
+           <span>Button</span>
          `
       }
   })
