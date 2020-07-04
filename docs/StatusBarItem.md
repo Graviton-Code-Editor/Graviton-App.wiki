@@ -4,6 +4,7 @@ Constructor properties:
 * label: Button's text
 * action: Action on left-click
 * contextAction: Action on right-click
+* component: Puffin component (optional, use instead of label)
 * important: Highlight the button or not ( default to false)
 * position: Show it in the left or right ( default to left )
 * hint: Text when hovering the button
@@ -65,6 +66,20 @@ function entry(API){
   new API.StatusBarItem({
     label: 'Button',
     position: 'right'
+  })
+}
+```
+
+Passing a custom puffin component:
+
+```javascript
+function entry(API){
+  new API.StatusBarItem({
+     component(){
+        return API.puffin.element`
+           <span>lol</span>
+         `
+      }
   })
 }
 ```
